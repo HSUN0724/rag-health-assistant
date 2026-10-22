@@ -58,7 +58,7 @@
 ## 專案結構
 
 ```
-NLP3/
+NLP-HW3/
 ├── config.py          # 設定：模型名稱、資料庫路徑、爬蟲頻道
 ├── db.py              # SQLite 資料表與存取
 ├── llm.py             # 呼叫 Ollama（chat / embed）
@@ -92,8 +92,8 @@ NLP3/
 
 ### 取得程式碼
 ```bash
-git clone https://github.com/HSUN0724/NLP.git
-cd NLP/NLP3
+git clone https://github.com/HSUN0724/NLP-HW3.git
+cd NLP-HW3
 ```
 
 ### 1. 安裝 Ollama 並下載模型
